@@ -3,7 +3,7 @@ function generatePassword(length, lowercase, uppercase, numbers, symbols) {
     const upperCaseChars = 'abcdefghijklmnopqrstuvwxyz'
     const numbersChars = '0123456789'
     const symbolsChars = '!@#$%*-=+'
-   
+
     let allowChars = ''
     let password = ''
     allowChars += lowercase ? lowerCaseChars : ''
